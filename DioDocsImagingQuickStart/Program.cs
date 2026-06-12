@@ -84,7 +84,7 @@ var tf = new TextFormat()
 g.DrawString("夏はやっぱりスイカ！", tf, new PointF(500, 300));
 
 // 保存
-bmp4.SaveAsJpeg("drawtext.jpeg");
+bmp4.SaveAsJpeg("drawtext.jpg");
 
 ////////// 画像を読み込み、合成 //////////
 // 画像を読み込み
